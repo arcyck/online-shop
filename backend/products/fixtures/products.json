@@ -1,0 +1,112 @@
+[
+    {
+        "model": "products.products",
+        "pk": 1,
+        "fields": {
+            "name": "Purple shirt",
+            "price": "20.99",
+            "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+            "image": "https://placehold.co/600x400/png",
+            "category": "Shirts"
+        }
+    },
+    {
+        "model": "products.products",
+        "pk": 2,
+        "fields": {
+            "name": "Brown shoe",
+            "price": "15.00",
+            "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+            "image": "https://placehold.co/600x400/png",
+            "category": "Shoes"
+        }
+    },
+    {
+        "model": "products.products",
+        "pk": 3,
+        "fields": {
+            "name": "Pink pants",
+            "price": "20.99",
+            "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+            "image": "https://placehold.co/600x400/png",
+            "category": "Pants"
+        }
+    },
+    {
+        "model": "products.products",
+        "pk": 4,
+        "fields": {
+            "name": "Blue shirt",
+            "price": "30.00",
+            "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+            "image": "https://placehold.co/600x400/png",
+            "category": "Shirts"
+        }
+    },
+    {
+        "model": "products.products",
+        "pk": 5,
+        "fields": {
+            "name": "Red shoe",
+            "price": "25.00",
+            "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+            "image": "https://placehold.co/600x400/png",
+            "category": "Shoes"
+        }
+    },
+    {
+        "model": "products.products",
+        "pk": 6,
+        "fields": {
+            "name": "Cargo pants",
+            "price": "15.00",
+            "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+            "image": "https://placehold.co/600x400/png",
+            "category": "Pants"
+        }
+    },
+    {
+        "model": "products.products",
+        "pk": 7,
+        "fields": {
+            "name": "Green shirt",
+            "price": "14.00",
+            "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+            "image": "https://placehold.co/600x400/png",
+            "category": "Shirts"
+        }
+    },
+    {
+        "model": "products.products",
+        "pk": 8,
+        "fields": {
+            "name": "Black pants",
+            "price": "25.00",
+            "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+            "image": "https://placehold.co/600x400/png",
+            "category": "Pants"
+        }
+    },
+    {
+        "model": "products.products",
+        "pk": 9,
+        "fields": {
+            "name": "White shoe",
+            "price": "35.99",
+            "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+            "image": "https://placehold.co/600x400/png",
+            "category": "Shoe"
+        }
+    },
+    {
+        "model": "products.products",
+        "pk": 10,
+        "fields": {
+            "name": "Black socks",
+            "price": "10.00",
+            "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+            "image": "https://placehold.co/600x400/png",
+            "category": "Socks"
+        }
+    }
+]

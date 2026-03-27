@@ -1,0 +1,40 @@
+services:
+
+  mysql-db:
+    image: mysql
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: ${DATABASE_ROOT_PASSWORD}
+      MYSQL_DATABASE: ${DATABASE_NAME}
+      MYSQL_USER: ${DATABASE_USERNAME}
+      MYSQL_PASSWORD: ${DATABASE_PASSWORD}
+    ports:
+      - "3306"
+    volumes:
+      - mysql-db:/var/lib/mysql
+    env_file:
+      - .env
+  django-backend:
+    build: ./backend
+    ports:
+      - "8000:8000"
+    container_name: django-backend-online-shop
+    depends_on:
+      - "mysql-db"
+    environment:
+      DJANGO_SECRET_KEY: ${DJANGO_SECRET_KEY}
+      DEBUG: False
+      DJANGO_LOGLEVEL: ${DEBUB_LOG_LEVEL}
+      DJANGO_ALLOWED_HOST: ${DJANGO_ALLOWED_HOST}
+      DATABASE_NAME: ${DATABASE_NAME}
+      DATABASE_USERNAME: ${DATABASE_USERNAME}
+      DATABASE_PASSWORD: ${DATABASE_PASSWORD}
+      DATABASE_HOST: ${DATABASE_HOST}
+      DATABASE_PORT: 3306
+    env_file:
+      - .env
+    volumes:
+      - ./backend:/app
+volumes:
+  mysql-db:
+  static_volume: 
